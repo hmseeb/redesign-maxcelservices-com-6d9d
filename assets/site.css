@@ -102,7 +102,7 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
 /* mirrored so the hands and wrenches land in the tall Virginia window */
 .sash img{width:100%;height:100%;object-fit:cover;object-position:40% 0;transform:scaleX(-1)}
 .wedge{position:absolute;left:0;top:0;width:100%;height:100%;background:var(--light);clip-path:polygon(29.6% 23%,63% 5.6%,63% 38%,49% 29%,35% 38%,35% 26.6%);color:var(--ink);text-decoration:none}
-.wedge span{position:absolute;right:38.6%;top:14.5%;text-align:right;font:800 clamp(1.05rem,2.7vw,3rem)/.86 var(--disp);letter-spacing:-.015em}
+.wedge span{position:absolute;left:53.5%;top:21.3%;transform:translate(-50%,-50%);text-align:center;font:800 clamp(1.7rem,min(3.35vw,6.1vh),3.4rem)/.95 var(--disp);letter-spacing:-.015em}
 .wedge:focus-visible{outline:0}.wedge:focus-visible span{text-decoration:underline;text-decoration-thickness:4px}
 .doors{position:absolute;inset:auto 0 0;display:grid;grid-template-columns:34fr 1fr 28fr 1fr 36fr}
 .doors a{background:var(--ink);color:#fff;text-decoration:none;padding:14px clamp(8px,1.4vw,22px) 16px;transition:opacity .16s;min-width:0}
@@ -119,6 +119,7 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
   .hero .acts{margin-top:14px;gap:4px 22px}.hero .call{width:100%}
   .hero .acts .quiet{display:none}
   .houses{height:clamp(300px,88vw,620px);margin-top:2px}
+  .wedge span{font-size:clamp(18px,4.6vw,2.6rem)}
   .doors a{padding:8px 4px 10px;min-height:56px}.doors span{font-size:.9375rem}
   .doors b{font-size:clamp(16px,4.1vw,2rem);letter-spacing:-.02em}
 }
