@@ -133,7 +133,8 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
 .syms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:32px;column-gap:clamp(20px,3vw,48px)}
 .syms a{display:flex;align-items:center;min-height:68px;font:700 clamp(1.45rem,2.1vw,2rem)/1.05 var(--disp);text-decoration:none;border-bottom:1px solid #4a463f;padding:8px 0}
 .syms a:hover{text-decoration:underline;text-decoration-thickness:2px}
-.syms a[aria-current]{border-bottom:4px solid #fff;padding-bottom:5px}
+.syms a[aria-current]{background:#fff;color:#12110e;border-bottom-color:#fff;padding-inline:16px;clip-path:var(--cut)}
+.syms a[aria-current]:focus-visible{outline-color:#12110e;outline-offset:-6px}
 .panel{background:#fff;color:var(--ink);padding:clamp(84px,8vw,120px) clamp(22px,2.6vw,44px) 38px;clip-path:polygon(0 62px,46% 0,100% 50px,100% 100%,0 100%)}
 .panel .small,.house .small{color:var(--mute)}
 .panel :focus-visible{outline-color:var(--ink)}
