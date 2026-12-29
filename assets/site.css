@@ -372,4 +372,7 @@ dialog{border:0;border-radius:var(--r);padding:30px;max-width:30em;background:#f
 .stone .guide a{background:var(--white)}.guide a:hover{background:var(--sand2)}.guide h3{font-size:clamp(1.4rem,2vw,1.8rem);margin-bottom:6px}
 @media(max-width:700px){.guide{grid-template-columns:minmax(0,1fr)}}
 @media(min-width:1280px) and (max-width:1439px){.top .wrap{gap:12px}.logo img{width:146px}.nav summary{padding-inline:9px}.top .call{padding-inline:16px}}
+@media(max-width:899px){.open .block .ph{height:auto;width:100%;aspect-ratio:4/3;order:0}.open .block{order:-1}}
+/* off-screen sections of the long homepage are laid out when they come near */
+.hero~.sec:not(#request):not(#areas){content-visibility:auto;contain-intrinsic-size:auto 900px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
