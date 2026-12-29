@@ -119,8 +119,8 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
   .hero .acts{margin-top:14px;gap:4px 22px}.hero .call{width:100%}
   .hero .acts .quiet{display:none}
   .houses{height:clamp(300px,88vw,620px);margin-top:2px}
-  .doors a{padding:8px 6px 10px}.doors span{font-size:.9375rem}
-  .doors b{font-size:clamp(1.02rem,4.7vw,2rem)}
+  .doors a{padding:8px 4px 10px;min-height:56px}.doors span{font-size:.9375rem}
+  .doors b{font-size:clamp(16px,4.1vw,2rem);letter-spacing:-.02em}
 }
 @media(prefers-reduced-motion:no-preference){
   @keyframes rise{from{transform:translateY(26px)}}
@@ -383,5 +383,6 @@ dialog{border:0;padding:30px;max-width:30em;background:#fff;color:var(--ink)}dia
 .trades figure{overflow:hidden}
 .open .block .ph{height:100%;aspect-ratio:auto;order:0;min-width:0}.block{grid-template-columns:minmax(0,6fr) minmax(0,2.3fr) minmax(0,2.3fr)}
 .block a{min-width:0}.block a b{font-size:clamp(1.05rem,1.7vw,1.75rem)}
-@media(max-width:360px){.doors b,.row3 b{font-size:.92rem}.doors a{padding-inline:4px}.row3 .h{padding-inline:4px}.hero h1{font-size:2.3rem}.block a b{font-size:.95rem}.block a{padding-inline:4px}}
+@media(max-width:340px){.doors b{font-size:15px}}
+@media(max-width:360px){.row3 b{font-size:.92rem}.doors a{padding-inline:4px}.row3 .h{padding-inline:4px}.hero h1{font-size:2.3rem}.block a b{font-size:.95rem}.block a{padding-inline:4px}}
 h1,h2,h3,.call,.quiet{word-spacing:.05em}h3,.foot h2,.sheet h2,.syms a,.links a{letter-spacing:0;word-spacing:.09em}
