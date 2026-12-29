@@ -151,7 +151,8 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
 .t-el{grid-column:7/13;align-self:end;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}
 .t-el figure{aspect-ratio:3/5;clip-path:var(--roofC);order:2}.t-el figure img{object-position:62% 50%}
 .trades h3{font-size:clamp(2.2rem,3.4vw,3.4rem);margin-bottom:12px}.t-hvac h3{margin-top:22px}
-.svc{margin-top:16px}
+.svc{margin-top:24px}
+.trades article>p,.pair article>div>p{font-size:18px;line-height:1.6;margin-bottom:0}
 .svc a{display:block;padding:12px 0;border-top:1px solid var(--rule);text-decoration:none;line-height:1.35}
 .svc a b{display:block;font-weight:700}.svc a:hover b{text-decoration:underline}
 .t-hvac .svc{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}
